@@ -29,9 +29,11 @@ The project demonstrates GUI design with KV language, event handling, and dynami
    python main.py
    
 ## 🎮How to Play
--Click on Rock, Paper, or Scissors image buttons.
--The AI will randomly select its move.
--The combo image and result label will update.
--Scores are tracked for both sides.
+- Click on Rock, Paper, or Scissors image buttons.
+- The AI will randomly select its move.
+- The combo image and result label will update.
+- Scores are tracked for both sides.
 
 ## 📸 Screenshot
+![Game Screenshot](Screenshot%202025-08-31%20162221.png)
+
